@@ -1,13 +1,12 @@
 # Project context
 
-Before project work, read the PROGRESS snapshot and STRUCTURE's
+Core Horsemen records: [BRAIN.md](BRAIN.md), [VISION.md](VISION.md), [PROGRESS.md](PROGRESS.md), [ANATOMY.md](ANATOMY.md).
+
+Supporting project docs: [DESIGN.md](DESIGN.md), [README.md](README.md), [CHANGELOG.md](CHANGELOG.md).
+
+Before project work, read the PROGRESS snapshot and ANATOMY's
 "Read before changing" section. Read the other records when the task needs
 them. Use the `horsemen` skill to update them.
-
-- [VISION.md](VISION.md): draft direction, assumptions, and owner questions
-- [BRAIN.md](BRAIN.md): knowledge locations, save rules, and access limits
-- [PROGRESS.md](PROGRESS.md): current state, gates, and next steps
-- [STRUCTURE.md](STRUCTURE.md): package map and required reading
 
 ## Package rules
 

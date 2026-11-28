@@ -67,3 +67,10 @@ owner's private registry. No private mapping or account is verified here.
   a6b770d records a sync, but the checkout has no sync procedure. Hung decides.
 - Is a separate private knowledge home approved? No destination is recorded.
   Hung decides before any external write.
+
+## Project records
+
+- [VISION.md](VISION.md): purpose, intended users and outcomes.
+- [PROGRESS.md](PROGRESS.md): current evidence, decision gates and next steps.
+- [ANATOMY.md](ANATOMY.md): implemented architecture, tech stack and working commands.
+- Supporting: [DESIGN.md](DESIGN.md), [README.md](README.md), and [CHANGELOG.md](CHANGELOG.md).

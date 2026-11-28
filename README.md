@@ -187,4 +187,4 @@ not covered by this license.
 - [VISION.md](VISION.md): draft direction, assumptions, and open questions.
 - [BRAIN.md](BRAIN.md): knowledge locations and access rules.
 - [PROGRESS.md](PROGRESS.md): current state, gates, and next steps.
-- [STRUCTURE.md](STRUCTURE.md): package map and required reading.
+- [ANATOMY.md](ANATOMY.md): package map and required reading.
