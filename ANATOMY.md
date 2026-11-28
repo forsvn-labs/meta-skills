@@ -9,6 +9,14 @@ The current tree was mirrored in commit a6b770d on 2026-08-11.
 - **Distribution:** Claude Code uses [marketplace metadata](.claude-plugin/marketplace.json); Codex uses [plugin metadata](.codex-plugin/plugin.json). The generic `skills` installer scans the skill folders. [VERSIONS.md](VERSIONS.md) indexes the independently versioned skills.
 - **Verification:** inspect the host-specific install and discovery examples in [README.md](README.md). A local install or source mirror is not proof of a published package.
 
+### Runtime and delivery evidence
+
+Claude Code and Codex discovery are configured; a local host or the generic skills installer reads Markdown. Host versions are not pinned here. The older GitHub release record does not lift the newer public-install identity hold in [PROGRESS.md](PROGRESS.md).
+
+### Direct dependencies
+
+**None.** This checkout has no package manifest or lockfile. Agent hosts provide any runtime tooling; the per-skill versions in [VERSIONS.md](VERSIONS.md) are release versions, not dependencies.
+
 ## At a glance
 
 ```text
